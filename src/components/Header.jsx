@@ -38,8 +38,9 @@ export function Header({
     <header
       style={{
         paddingTop: 'calc(env(safe-area-inset-top, 0px) + 8px)',
+        height: 'calc(48px + env(safe-area-inset-top, 0px))',
       }}
-      className="sticky top-0 z-50 flex h-[48px] items-center justify-between border-b border-slate-800 bg-[#0F172A] px-3.5 pb-2 backdrop-blur-md transition-all box-border"
+      className="sticky top-0 z-50 flex items-center justify-between border-b border-slate-800 bg-[#0F172A] px-3.5 pb-2 transition-all box-border"
     >
       {/* Brand Logo */}
       <div className="flex items-center shrink-0">
